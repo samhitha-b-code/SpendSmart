@@ -1,0 +1,665 @@
+{
+  "users": [
+    {
+      "email": "nimmi@gmail.com",
+      "fullName": "nimmi",
+      "password": "Nimmi@12",
+      "createdAt": "2025-11-15T12:34:12.162Z",
+      "id": 1
+    },
+    {
+      "email": "ajay@gmail.com",
+      "fullName": "Ajay",
+      "password": "Ajay@1234",
+      "createdAt": "2025-11-15T12:52:51.484Z",
+      "id": 2
+    },
+    {
+      "email": "ramu@gmail.com",
+      "fullName": "ramu",
+      "password": "Ramu@123",
+      "createdAt": "2025-11-15T12:58:51.696Z",
+      "id": 3
+    },
+    {
+      "email": "tony@gmail.com",
+      "fullName": "tony",
+      "password": "Tony@1234",
+      "createdAt": "2025-11-16T06:20:31.242Z",
+      "id": 4
+    },
+    {
+      "email": "joshitha@gmail.com",
+      "fullName": "joshitha",
+      "password": "Joshi@123",
+      "createdAt": "2025-11-26T05:23:39.213Z",
+      "id": 5
+    },
+    {
+      "email": "sumana@gmail.com",
+      "fullName": "Sumana",
+      "password": "Sumana@123",
+      "createdAt": "2025-11-27T08:51:56.543Z",
+      "id": 6
+    },
+    {
+      "email": "ramana@gmail.com",
+      "fullName": "Ramana",
+      "password": "#Ramana5577",
+      "createdAt": "2025-12-02T09:07:54.058Z",
+      "id": 7
+    },
+    {
+      "email": "samhithabaluvuri06@gmail.com",
+      "fullName": "sam",
+      "password": "Swanthana@06",
+      "createdAt": "2025-12-04T08:31:31.402Z",
+      "id": 8
+    }
+  ],
+  "savingsGoals": [
+    {
+      "title": "dress",
+      "targetAmount": 2000,
+      "deadline": "2026-12-20",
+      "userId": 1,
+      "savedAmount": 12,
+      "createdAt": "2025-11-15T13:15:58.924Z",
+      "id": 1
+    },
+    {
+      "title": "emergency",
+      "targetAmount": 2000,
+      "deadline": "2025-11-25",
+      "userId": 2,
+      "savedAmount": 100,
+      "createdAt": "2025-11-15T17:45:08.591Z",
+      "id": 2
+    },
+    {
+      "title": "Dress",
+      "targetAmount": 5000,
+      "deadline": "2026-01-25",
+      "userId": 4,
+      "savedAmount": 100,
+      "createdAt": "2025-11-16T13:26:49.422Z",
+      "id": 3
+    },
+    {
+      "title": "Vacation",
+      "targetAmount": 10000,
+      "deadline": "2026-05-20",
+      "userId": 4,
+      "savedAmount": 500,
+      "createdAt": "2025-11-16T13:28:05.563Z",
+      "id": 4
+    },
+    {
+      "title": "Dress",
+      "targetAmount": 3000,
+      "deadline": "2026-02-12",
+      "userId": 5,
+      "savedAmount": 100,
+      "createdAt": "2025-11-26T05:26:10.117Z",
+      "id": 5
+    },
+    {
+      "title": "Dress",
+      "targetAmount": 3000,
+      "deadline": "2026-01-30",
+      "userId": 6,
+      "savedAmount": 100,
+      "createdAt": "2025-11-27T08:54:33.312Z",
+      "id": 6
+    },
+    {
+      "title": "dress",
+      "targetAmount": 5000,
+      "deadline": "2026-01-03",
+      "userId": 7,
+      "savedAmount": 100,
+      "createdAt": "2025-12-02T09:15:34.689Z",
+      "id": 7
+    },
+    {
+      "title": "Emergency",
+      "targetAmount": 50000,
+      "deadline": "2026-08-15",
+      "userId": 8,
+      "savedAmount": 5000,
+      "createdAt": "2025-12-04T08:32:03.727Z",
+      "id": 8
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "userId": 1,
+      "type": "expense",
+      "amount": 50,
+      "category": "Food & Dining",
+      "description": "Grocery shopping",
+      "date": "2025-11-10",
+      "createdAt": "2025-11-10T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "type": "income",
+      "amount": 3000,
+      "category": "Salary",
+      "description": "Monthly salary",
+      "date": "2025-11-01",
+      "createdAt": "2025-11-01T09:00:00Z"
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "type": "expense",
+      "amount": 120,
+      "category": "Transportation",
+      "description": "Gas and maintenance",
+      "date": "2025-11-12",
+      "createdAt": "2025-11-12T14:20:00Z"
+    },
+    {
+      "userId": 1,
+      "type": "expense",
+      "amount": "20.00",
+      "category": "Healthcare",
+      "description": "clinic",
+      "date": "2025-11-14",
+      "createdAt": "2025-11-14T11:11:26.946Z",
+      "id": "BFYHcjc"
+    },
+    {
+      "userId": 1,
+      "type": "expense",
+      "amount": "100",
+      "category": "Healthcare",
+      "description": "clinic",
+      "date": "2025-11-14",
+      "createdAt": "2025-11-14T11:24:50.133Z",
+      "id": "_O0-LHA"
+    },
+    {
+      "type": "expense",
+      "amount": "100",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-15",
+      "createdAt": "2025-11-15T12:36:28.075Z",
+      "id": "u2-a2Fg"
+    },
+    {
+      "type": "income",
+      "amount": "1000",
+      "category": "Salary",
+      "description": "salary",
+      "date": "2025-11-15",
+      "createdAt": "2025-11-15T12:40:59.647Z",
+      "id": "uvmdwBK"
+    },
+    {
+      "type": "expense",
+      "amount": "50",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-15",
+      "createdAt": "2025-11-15T12:47:41.775Z",
+      "id": "HOJyglZ"
+    },
+    {
+      "type": "income",
+      "amount": "5000",
+      "category": "Salary",
+      "description": "salary",
+      "date": "2025-11-15",
+      "userId": 2,
+      "createdAt": "2025-11-15T12:57:54.579Z",
+      "id": "7G2Tllh"
+    },
+    {
+      "type": "expense",
+      "amount": "1900",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-15",
+      "userId": 1,
+      "createdAt": "2025-11-15T13:26:54.755Z",
+      "id": "9AGSy1P"
+    },
+    {
+      "type": "expense",
+      "amount": "1900",
+      "category": "Shopping",
+      "description": "shopping",
+      "date": "2025-11-15",
+      "userId": 1,
+      "createdAt": "2025-11-15T13:27:33.566Z",
+      "id": "sgBOKPP"
+    },
+    {
+      "type": "expense",
+      "amount": "450",
+      "category": "Transportation",
+      "description": "car",
+      "date": "2025-11-15",
+      "userId": 1,
+      "createdAt": "2025-11-15T13:36:22.677Z",
+      "id": "njKy-zM"
+    },
+    {
+      "type": "expense",
+      "amount": "2000",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-15",
+      "userId": 2,
+      "createdAt": "2025-11-15T18:01:53.021Z",
+      "id": "JXvPvy2"
+    },
+    {
+      "type": "expense",
+      "amount": "700",
+      "category": "Transportation",
+      "description": "car",
+      "date": "2025-11-15",
+      "userId": 2,
+      "createdAt": "2025-11-15T18:02:18.264Z",
+      "id": "uGKRZT_"
+    },
+    {
+      "type": "expense",
+      "amount": "2000",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-16",
+      "id": "oTD1yDO"
+    },
+    {
+      "type": "expense",
+      "amount": "2100",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-16",
+      "id": "Uf8ep8u"
+    },
+    {
+      "type": "expense",
+      "amount": "2100",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-16",
+      "id": "BEiRXOt"
+    },
+    {
+      "type": "expense",
+      "amount": "1500",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-16",
+      "id": "OhbsS6r"
+    },
+    {
+      "type": "income",
+      "amount": "20000",
+      "category": "Salary",
+      "description": "salary",
+      "date": "2025-11-16",
+      "userId": 4,
+      "createdAt": "2025-11-16T13:21:56.240Z",
+      "id": "aQl8PCy"
+    },
+    {
+      "type": "expense",
+      "amount": "2200",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-16",
+      "id": "qqIjVoM",
+      "userId": 4
+    },
+    {
+      "userId": 4,
+      "type": "expense",
+      "category": "Savings",
+      "amount": 100,
+      "description": "Contribution to Dress",
+      "date": "2025-11-16",
+      "createdAt": "2025-11-16T13:26:54.041Z",
+      "id": "zwNOIdn"
+    },
+    {
+      "userId": 4,
+      "type": "expense",
+      "category": "Savings",
+      "amount": 500,
+      "description": "Contribution to Vacation",
+      "date": "2025-11-16",
+      "createdAt": "2025-11-16T13:28:11.356Z",
+      "id": "jZipv_G"
+    },
+    {
+      "type": "income",
+      "amount": "30000",
+      "category": "Salary",
+      "description": "salary",
+      "date": "2025-11-26",
+      "userId": 5,
+      "createdAt": "2025-11-26T05:24:15.628Z",
+      "id": "KcChVpI"
+    },
+    {
+      "type": "expense",
+      "amount": "5000",
+      "category": "Food & Dining",
+      "description": "food",
+      "date": "2025-11-26",
+      "id": "vO2B9Ie",
+      "userId": 5
+    },
+    {
+      "userId": 5,
+      "type": "expense",
+      "category": "Savings",
+      "amount": 100,
+      "description": "Contribution to Dress",
+      "date": "2025-11-26",
+      "createdAt": "2025-11-26T05:26:15.382Z",
+      "id": "Scb_JGR"
+    },
+    {
+      "type": "income",
+      "amount": "40000",
+      "category": "Salary",
+      "description": "salary",
+      "date": "2025-11-27",
+      "userId": 6,
+      "createdAt": "2025-11-27T08:52:19.223Z",
+      "id": "JbFQhjk"
+    },
+    {
+      "type": "income",
+      "amount": "100000",
+      "category": "Salary",
+      "description": "sfhgjhk",
+      "date": "2025-12-02",
+      "userId": 7,
+      "createdAt": "2025-12-02T11:41:35.407Z",
+      "id": "aMma3ag"
+    },
+    {
+      "type": "expense",
+      "amount": "1000",
+      "category": "Food & Dining",
+      "description": "sdgtdh",
+      "date": "2025-12-02",
+      "userId": 7,
+      "createdAt": "2025-12-02T11:41:53.235Z",
+      "id": "_fPJZ2V"
+    },
+    {
+      "userId": 8,
+      "type": "expense",
+      "category": "Savings",
+      "amount": 3000,
+      "description": "Contribution to Emergency",
+      "date": "2025-12-04",
+      "createdAt": "2025-12-04T08:32:10.691Z",
+      "id": "eZuxoSp"
+    },
+    {
+      "type": "income",
+      "amount": "80000",
+      "category": "Salary",
+      "description": ".",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:32:59.515Z",
+      "id": "D9-ceif"
+    },
+    {
+      "type": "expense",
+      "amount": "2000",
+      "category": "Shopping",
+      "description": "For christmas",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:33:37.698Z",
+      "id": "L3ioPHM"
+    },
+    {
+      "type": "expense",
+      "amount": "2500",
+      "category": "Food & Dining",
+      "description": "random",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:33:54.807Z",
+      "id": "nNjrXEu"
+    },
+    {
+      "type": "expense",
+      "amount": "20000",
+      "category": "Bills & Utilities",
+      "description": "bills",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:34:19.518Z",
+      "id": "6-he2xO"
+    },
+    {
+      "type": "income",
+      "amount": "5000",
+      "category": "Other Income",
+      "description": "pocket money from mom",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:35:45.575Z",
+      "id": "m2NhT-r"
+    },
+    {
+      "userId": 8,
+      "type": "expense",
+      "category": "Savings",
+      "amount": 2000,
+      "description": "Contribution to Emergency",
+      "date": "2025-12-04",
+      "createdAt": "2025-12-04T08:37:30.952Z",
+      "id": "WBQACeF"
+    },
+    {
+      "type": "expense",
+      "amount": "500",
+      "category": "Transportation",
+      "description": ".",
+      "date": "2025-12-04",
+      "userId": 8,
+      "createdAt": "2025-12-04T08:42:00.082Z",
+      "id": "pnXG59E"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Food & Dining",
+      "type": "expense",
+      "icon": "🍔"
+    },
+    {
+      "id": "2",
+      "name": "Transportation",
+      "type": "expense",
+      "icon": "🚗"
+    },
+    {
+      "id": "3",
+      "name": "Shopping",
+      "type": "expense",
+      "icon": "🛍️"
+    },
+    {
+      "id": "4",
+      "name": "Entertainment",
+      "type": "expense",
+      "icon": "🎬"
+    },
+    {
+      "id": "5",
+      "name": "Bills & Utilities",
+      "type": "expense",
+      "icon": "💡"
+    },
+    {
+      "id": "7",
+      "name": "Education",
+      "type": "expense",
+      "icon": "📚"
+    },
+    {
+      "id": "8",
+      "name": "Other Expenses",
+      "type": "expense",
+      "icon": "📌"
+    },
+    {
+      "id": "9",
+      "name": "Salary",
+      "type": "income",
+      "icon": "💼"
+    },
+    {
+      "id": "10",
+      "name": "Business",
+      "type": "income",
+      "icon": "💰"
+    },
+    {
+      "id": "11",
+      "name": "Investments",
+      "type": "income",
+      "icon": "📈"
+    },
+    {
+      "id": "12",
+      "name": "Other Income",
+      "type": "income",
+      "icon": "💵"
+    },
+    {
+      "name": "Trip",
+      "type": "expense",
+      "icon": "✈️",
+      "id": "3BQFf7U"
+    },
+    {
+      "name": "gift",
+      "type": "expense",
+      "icon": "🎁",
+      "id": "53AHzVw"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "1",
+      "category": "Food & Dining",
+      "amount": 500,
+      "month": "2025-11",
+      "spent": 50
+    },
+    {
+      "id": "2",
+      "category": "Transportation",
+      "amount": 300,
+      "month": "2025-11",
+      "spent": 120
+    },
+    {
+      "id": "3",
+      "category": "Entertainment",
+      "amount": 200,
+      "month": "2025-11",
+      "spent": 0
+    },
+    {
+      "category": "Transportation",
+      "amount": "4000",
+      "month": "2025-11",
+      "spent": 0,
+      "id": "F5fF4ji"
+    },
+    {
+      "category": "Shopping",
+      "amount": "2000",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 1,
+      "id": "wxICCz6"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "1500",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 1,
+      "id": "QaivqaF"
+    },
+    {
+      "category": "Transportation",
+      "amount": "500",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 1,
+      "id": "9qlRUVt"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "2000",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 4,
+      "id": "-16JOH7"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "5000",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 5,
+      "id": "9ZJ2vPQ"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "5000",
+      "month": "2025-11",
+      "spent": 0,
+      "userId": 6,
+      "id": "o4s3pqD"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "5000",
+      "month": "2025-12",
+      "spent": 102000,
+      "userId": 7,
+      "id": "j46Sm4i"
+    },
+    {
+      "category": "Food & Dining",
+      "amount": "6000",
+      "month": "2025-12",
+      "spent": 0,
+      "userId": 8,
+      "id": "IKIfr5K"
+    },
+    {
+      "category": "Shopping",
+      "amount": "10000",
+      "month": "2025-12",
+      "spent": 0,
+      "userId": 8,
+      "id": "HooSuSL"
+    }
+  ]
+}
