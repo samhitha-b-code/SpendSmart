@@ -34,14 +34,7 @@ A modern personal finance management application that helps users track income a
 - Visual progress bars
 - Real-time spending tracking
 - Budget status indicators (good/warning/exceeded)
-
-### 📈 Reports & Analytics
-- **Pie Charts** - Expense and income breakdown
-- **Bar Charts** - Category comparison
-- **Line Charts** - 6-month trend analysis
-- **Monthly Comparison** - Income vs Expense visualization
-- Interactive charts with Recharts
-
+- 
 ### 🎨 Modern UI/UX
 - Clean, responsive design with Tailwind CSS
 - Smooth animations and transitions
